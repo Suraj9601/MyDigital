@@ -20,6 +20,8 @@ public class Farmer {
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long id;
 
+    private String role = "FARMER";
+
     @Column(nullable = false)
     private String name;
 

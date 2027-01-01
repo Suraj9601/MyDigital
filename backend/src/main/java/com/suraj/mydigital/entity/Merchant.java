@@ -18,6 +18,8 @@ public class Merchant {
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long id;
 
+    private String role = "MERCHANT";
+
     @Column(nullable = false)
     private String name;
 
